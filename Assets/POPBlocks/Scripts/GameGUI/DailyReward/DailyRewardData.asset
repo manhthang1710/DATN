@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eda552e59fb8814c8564364d877c8d4, type: 3}
+  m_Name: DailyRewardData
+  m_EditorClassIdentifier: 
+  DailyRewards:
+  - BoostType: 0
+    Icon: {fileID: 8388045179017592862, guid: f03dd5cf82936a04ea232853a289eb81, type: 3}
+    Count: 1
+    Description: 
+  - BoostType: 1
+    Icon: {fileID: 21300000, guid: 13af1b5a143f7e041b2b8a2f0b1d4043, type: 3}
+    Count: 1
+    Description: 
+  - BoostType: 2
+    Icon: {fileID: 21300000, guid: b4522afa3f90e7b40bb33f2dca74c207, type: 3}
+    Count: 1
+    Description: 
+  - BoostType: 3
+    Icon: {fileID: 21300000, guid: 436cc8d59d43c1c41b85942220b9632b, type: 3}
+    Count: 1
+    Description: 
+  - BoostType: 4
+    Icon: {fileID: 21300000, guid: f511258a00320bb4c937bd2a5dfa9853, type: 3}
+    Count: 1
+    Description: 
+  - BoostType: 5
+    Icon: {fileID: 21300000, guid: ea4e6c839f8987b48917c8c84eb50270, type: 3}
+    Count: 1
+    Description: 
+  - BoostType: 6
+    Icon: {fileID: 21300000, guid: e50f8868d94ca8a4a905bf1009372a09, type: 3}
+    Count: 1
+    Description: 
+  - BoostType: 7
+    Icon: {fileID: 21300000, guid: 365bebb4555136a4dbc7bf248a867cd3, type: 3}
+    Count: 20
+    Description: 
+  - BoostType: 7
+    Icon: {fileID: 21300000, guid: 365bebb4555136a4dbc7bf248a867cd3, type: 3}
+    Count: 10
+    Description: 

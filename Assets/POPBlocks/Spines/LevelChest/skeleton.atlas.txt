@@ -1,0 +1,12 @@
+skeleton.png
+size:2048,256
+filter:Linear,Linear
+baoxiang12
+bounds:978,102,341,121
+offsets:2,63,347,184
+baoxiang3
+bounds:326,55,343,168
+baoxiang6
+bounds:2,2,322,221
+baoxiang9
+bounds:671,57,305,166

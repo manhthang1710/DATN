@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 071dae2a0fab14204b2b0cf6c89ee8bc, type: 3}
+  m_Name: PoolSettings
+  m_EditorClassIdentifier: 
+  itemsToPool:
+  - objectToPool: {fileID: 1715481313972567665, guid: 04b22aa4f0c76a948b1da062cc486d70, type: 3}
+    poolName: Effects
+    amountToPool: 10
+    shouldExpand: 1
+    inEditor: 0
+  - objectToPool: {fileID: 1611069409294767, guid: b1b99b180d05087409935be9a7b8290a, type: 3}
+    poolName: Effects
+    amountToPool: 10
+    shouldExpand: 1
+    inEditor: 0
+  - objectToPool: {fileID: 1738574992709080437, guid: 26856178e0c8f6c47aa94b59483b1a12, type: 3}
+    poolName: Effects
+    amountToPool: 10
+    shouldExpand: 1
+    inEditor: 0
+  - objectToPool: {fileID: 1626532296184460, guid: 3e30f315b7e87a54b8875c4fc042050b, type: 3}
+    poolName: Effects
+    amountToPool: 3
+    shouldExpand: 1
+    inEditor: 0
+  - objectToPool: {fileID: 1542383598391615371, guid: f8e8a3c3436d61a4f86211154337d7e0, type: 3}
+    poolName: CollectItem
+    amountToPool: 3
+    shouldExpand: 1
+    inEditor: 0
+  - objectToPool: {fileID: 1217478534130450, guid: 1df0a077422acfd4bbe37862659cb533, type: 3}
+    poolName: Effects
+    amountToPool: 3
+    shouldExpand: 1
+    inEditor: 0
+  - objectToPool: {fileID: 4628227306093520696, guid: 5ef8b56ba9e9d104d92f317e4afa9125, type: 3}
+    poolName: Effects
+    amountToPool: 3
+    shouldExpand: 1
+    inEditor: 0

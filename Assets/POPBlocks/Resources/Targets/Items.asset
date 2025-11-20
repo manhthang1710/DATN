@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 916158237abc418aa86933707bcd6ab5, type: 3}
+  m_Name: Items
+  m_EditorClassIdentifier: 
+  showInEditor: 1
+  action: 2
+  countFromField: 0
+  targetSprites:
+    array:
+    - icon: {fileID: 21300000, guid: b968ba51c840dd34ca743371413943d7, type: 3}
+      uiSprite: 1
+      count: 0
+    - icon: {fileID: 21300000, guid: 1c16f83b03b8a9c4f9a8685f296b2063, type: 3}
+      uiSprite: 1
+      count: 0
+    - icon: {fileID: 21300000, guid: ab15be8f7b9de8d46a568908fdeb43c8, type: 3}
+      uiSprite: 1
+      count: 0
+    - icon: {fileID: 21300000, guid: 7058d262b9459844b8b56fad8febf8c9, type: 3}
+      uiSprite: 1
+      count: 0
+    - icon: {fileID: 21300000, guid: a9daaf091cc689949b6af331f2d43934, type: 3}
+      uiSprite: 1
+      count: 0
+    - icon: {fileID: 21300000, guid: 50017e83e4eb094488a6a436e7e61927, type: 3}
+      uiSprite: 1
+      count: 0
+  prefab: {fileID: 0}

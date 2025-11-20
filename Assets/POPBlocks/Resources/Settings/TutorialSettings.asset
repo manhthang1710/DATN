@@ -1,0 +1,497 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e91ee64f5a2b48deaed08fdd413c5ce1, type: 3}
+  m_Name: TutorialSettings
+  m_EditorClassIdentifier: 
+  tutorials:
+    array:
+    - level: 1
+      windows:
+        array:
+        - description: Touch 2 or more blocks of the same color to collect them
+          selection:
+            selectionTypes: 0
+            selectMatch: 2
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 0
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: -5207152975362788772, guid: abb02091d5455454ab7427a620ee74f8, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 0
+        - description: Collect blocks until you reach the target
+          selection:
+            selectionTypes: 4
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 1
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: 8086440837472292240, guid: faeb29de7d6ec154d9af66b6bb62e238, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: UI/SafeArea/top_panel/top_panel_02_right
+          showNextWindowOn: 2
+    - level: 2
+      windows:
+        array:
+        - description: Touch 5 blocks to create a ROCKET
+          selection:
+            selectionTypes: 0
+            selectMatch: 5
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 0
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: -5207152975362788772, guid: abb02091d5455454ab7427a620ee74f8, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 1
+        - description: Awesome! Now touch the ROCKET to see how it works!
+          selection:
+            selectionTypes: 1
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 0
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: -5207152975362788772, guid: abb02091d5455454ab7427a620ee74f8, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 3
+      windows:
+        array:
+        - description: Touch 7 blocks to create a BOMB
+          selection:
+            selectionTypes: 0
+            selectMatch: 7
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 0
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: -5207152975362788772, guid: abb02091d5455454ab7427a620ee74f8, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 1
+        - description: Awesome! Now touch the BOMB to see how it works!
+          selection:
+            selectionTypes: 1
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 1
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 0
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: -5207152975362788772, guid: abb02091d5455454ab7427a620ee74f8, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 4
+      windows:
+        array:
+        - description: Touch 9 blocks to create a PINWHEEL
+          selection:
+            selectionTypes: 0
+            selectMatch: 9
+            condition: 1
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 0
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: -5207152975362788772, guid: abb02091d5455454ab7427a620ee74f8, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 1
+        - description: Awesome! Now touch the PINWHEEL to see how it works!
+          selection:
+            selectionTypes: 1
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 2
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 0
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: -5207152975362788772, guid: abb02091d5455454ab7427a620ee74f8, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 5
+      windows:
+        array:
+        - description: Touch the connected elements to trigger a powerful explosion!
+          selection:
+            selectionTypes: 1
+            selectMatch: 9
+            condition: 1
+            selectBonusItemType: 3
+            selectBonusMerge: 4
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 0
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: -5207152975362788772, guid: abb02091d5455454ab7427a620ee74f8, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 1
+    - level: 6
+      windows:
+        array:
+        - description: Tap cubes next to a BALL to collect it!
+          selection:
+            selectionTypes: 8
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 1
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: 8086440837472292240, guid: faeb29de7d6ec154d9af66b6bb62e238, type: 3}
+          position: {x: 0, y: 600, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 9
+      windows:
+        array:
+        - description: Bring a Bear to the bottom to collect it!
+          selection:
+            selectionTypes: 7
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 1
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: 8086440837472292240, guid: faeb29de7d6ec154d9af66b6bb62e238, type: 3}
+          position: {x: 0, y: -200, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 10
+      windows:
+        array:
+        - description: Removes one item
+          selection:
+            selectionTypes: 4
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 0
+          dontDestroyCanvas: 1
+          tutorialPopup: {fileID: 8086440837472292240, guid: 53e2a111f1f92cf48b0334f9dc914524, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: UI/SafeArea/bottom_panel/Boosters/booster_button 1
+          showNextWindowOn: 0
+        - description: Touch a block to try it
+          selection:
+            selectionTypes: 3
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 4, y: 8}
+            selectRowColumn: 0
+          showButton: 0
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: -5207152975362788772, guid: abb02091d5455454ab7427a620ee74f8, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 13
+      windows:
+        array:
+        - description: Removes a row of items
+          selection:
+            selectionTypes: 4
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 0
+          dontDestroyCanvas: 1
+          tutorialPopup: {fileID: 8086440837472292240, guid: 53e2a111f1f92cf48b0334f9dc914524, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: UI/SafeArea/bottom_panel/Boosters/booster_button 2
+          showNextWindowOn: 0
+        - description: Touch a block to try it
+          selection:
+            selectionTypes: 5
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 3, y: 3}
+            selectRowColumn: 3
+          showButton: 0
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: -5207152975362788772, guid: abb02091d5455454ab7427a620ee74f8, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 15
+      windows:
+        array:
+        - description: Tap cube in a BUBBLE to collect it!
+          selection:
+            selectionTypes: 9
+            selectMatch: 2
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 0
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: -5207152975362788772, guid: abb02091d5455454ab7427a620ee74f8, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 17
+      windows:
+        array:
+        - description: Removes a column of items
+          selection:
+            selectionTypes: 4
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 0
+          dontDestroyCanvas: 1
+          tutorialPopup: {fileID: 8086440837472292240, guid: 53e2a111f1f92cf48b0334f9dc914524, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: UI/SafeArea/bottom_panel/Boosters/booster_button 3
+          showNextWindowOn: 0
+        - description: Touch a block to try it
+          selection:
+            selectionTypes: 6
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 3, y: 3}
+            selectRowColumn: 3
+          showButton: 0
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: -5207152975362788772, guid: c9c628fe759b395428b72e435a17e1df, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 20
+      windows:
+        array:
+        - description: Shuffles all colored game blocks
+          selection:
+            selectionTypes: 4
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 1
+          dontDestroyCanvas: 1
+          tutorialPopup: {fileID: 8086440837472292240, guid: 62ec1e862f473784ebe20ebae7efcacf, type: 3}
+          position: {x: 0, y: 0, z: 0}
+          noFade: 0
+          uiHighlightObject: UI/SafeArea/bottom_panel/Boosters/booster_button 4
+          showNextWindowOn: 2
+    - level: 21
+      windows:
+        array:
+        - description: Tap cubes next to a BOX to collect it!
+          selection:
+            selectionTypes: 8
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 1
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: 8086440837472292240, guid: faeb29de7d6ec154d9af66b6bb62e238, type: 3}
+          position: {x: 0, y: 600, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 31
+      windows:
+        array:
+        - description: Tap cubes next to a FIREFLY to collect it!
+          selection:
+            selectionTypes: 8
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 1
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: 8086440837472292240, guid: faeb29de7d6ec154d9af66b6bb62e238, type: 3}
+          position: {x: 0, y: 600, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 41
+      windows:
+        array:
+        - description: Remove cubes of the same color next to the COLORFUL BALL to
+            get it!
+          selection:
+            selectionTypes: 8
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 1
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: 8086440837472292240, guid: faeb29de7d6ec154d9af66b6bb62e238, type: 3}
+          position: {x: 0, y: 600, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 51
+      windows:
+        array:
+        - description: Make 2 matches next to a SNAIL to collect it
+          selection:
+            selectionTypes: 10
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 1
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: 8086440837472292240, guid: faeb29de7d6ec154d9af66b6bb62e238, type: 3}
+          position: {x: 0, y: 650, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 61
+      windows:
+        array:
+        - description: JELLY spreads in each move if you do not blast it!
+          selection:
+            selectionTypes: 11
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 1
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: 8086440837472292240, guid: faeb29de7d6ec154d9af66b6bb62e238, type: 3}
+          position: {x: 0, y: 600, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2
+    - level: 71
+      windows:
+        array:
+        - description: Remove cubes of the same color next to the COLORFUL BOX to
+            get it!
+          selection:
+            selectionTypes: 8
+            selectMatch: 0
+            condition: 0
+            selectBonusItemType: 0
+            selectBonusMerge: 0
+            selectAllBlocks: 0
+            selectBlock: {x: 0, y: 0}
+            selectRowColumn: 0
+          showButton: 1
+          dontDestroyCanvas: 0
+          tutorialPopup: {fileID: 8086440837472292240, guid: faeb29de7d6ec154d9af66b6bb62e238, type: 3}
+          position: {x: 0, y: 600, z: 0}
+          noFade: 0
+          uiHighlightObject: 
+          showNextWindowOn: 2

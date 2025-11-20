@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: faa11ec82e9746928e211e7f096812ca, type: 3}
+  m_Name: Settings
+  m_EditorClassIdentifier: 
+  gameAnalyticsIosGameKey: 
+  gameAnalyticsIosSecretKey: 
+  gameAnalyticsAndroidGameKey: 41e9a91fca90b8e527fcd5fe252dc47f
+  gameAnalyticsAndroidSecretKey: 869f890247bbf8ad276aead1ed997aad1a162423
+  facebookAppId: 1308670844418043
+  facebookClientToken: a6f67dea6969ba9d315a4a6f7c470396
+  adjustIOSToken: 
+  adjustAndroidToken: gyupkmvcgykg
+  EditorIdfa: 289abeeb-804b-492a-9576-e6d11a61d47c
+  UseRemoteConfig: 0
+  UseVoodooAnalytics: 1
+  companyName: NAPA GAMES STUDIO
+  privacyPolicyURL: https://napagamesprivacy.blogspot.com/2025/05/privacy-policy-this-service-is-provided.html
+  developerContactEmail: npg.studio.gaming@gmail.com

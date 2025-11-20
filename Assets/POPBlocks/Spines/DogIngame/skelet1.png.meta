@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: a6f7cd380265d4c498664c178e8ede38
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4819931225984249436
+    second: skelet1_0
+  - first:
+      213: 392915861710504716
+    second: skelet1_1
+  - first:
+      213: -3025893284240987443
+    second: skelet1_2
+  - first:
+      213: 8723764511050695704
+    second: skelet1_3
+  - first:
+      213: 2040624868327552042
+    second: skelet1_4
+  - first:
+      213: 2935336912184522416
+    second: skelet1_5
+  - first:
+      213: 239800808310297148
+    second: skelet1_6
+  - first:
+      213: -5631125282067286011
+    second: skelet1_7
+  - first:
+      213: -5170906286150506994
+    second: skelet1_8
+  - first:
+      213: -8160484908110227498
+    second: skelet1_9
+  - first:
+      213: 643154263060468750
+    second: skelet1_10
+  - first:
+      213: 974706880060735246
+    second: skelet1_11
+  - first:
+      213: -8520693018570960682
+    second: skelet1_12
+  - first:
+      213: 1343979528325292071
+    second: skelet1_13
+  - first:
+      213: 1534294094153953990
+    second: skelet1_14
+  - first:
+      213: -1573023227271098270
+    second: skelet1_15
+  - first:
+      213: -2156274303643774738
+    second: skelet1_16
+  - first:
+      213: 5019294991793250802
+    second: skelet1_17
+  - first:
+      213: -8199993334909132385
+    second: skelet1_18
+  - first:
+      213: -9066451936592369841
+    second: skelet1_19
+  - first:
+      213: -162292355877261150
+    second: skelet1_20
+  - first:
+      213: 8646302655721336025
+    second: skelet1_21
+  - first:
+      213: 6485670209855880477
+    second: skelet1_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: skelet1_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 174
+        width: 152
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5eaa96b9e5d3e240800000000000000
+      internalID: 4819931225984249436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 241
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c030fdbf4eae37500800000000000000
+      internalID: 392915861710504716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_2
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 174
+        width: 70
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca6390071ed106d0800000000000000
+      internalID: -3025893284240987443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_3
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 231
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81406513a99011970800000000000000
+      internalID: 8723764511050695704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 262
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24fd7c8181c15c10800000000000000
+      internalID: 2040624868327552042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_5
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 174
+        width: 126
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6b9da9e596cb820800000000000000
+      internalID: 2935336912184522416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_6
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1
+        width: 261
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32df2c8091f35300800000000000000
+      internalID: 239800808310297148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_7
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 174
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50878a414693ad1b0800000000000000
+      internalID: -5631125282067286011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_8
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 174
+        width: 55
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e062a2f11204d38b0800000000000000
+      internalID: -5170906286150506994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_9
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 174
+        width: 56
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d75721563220ce80800000000000000
+      internalID: -8160484908110227498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_10
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 106
+        width: 75
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e045f790561fce800800000000000000
+      internalID: 643154263060468750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_11
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 106
+        width: 45
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f36224ebad68d00800000000000000
+      internalID: 974706880060735246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_12
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 101
+        width: 52
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d05deb18da60c980800000000000000
+      internalID: -8520693018570960682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_13
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 121
+        width: 36
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720e933a246c6a210800000000000000
+      internalID: 1343979528325292071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_14
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 102
+        width: 44
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2b60f7958ea4510800000000000000
+      internalID: 1534294094153953990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_15
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1
+        width: 115
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260511385bf7b2ae0800000000000000
+      internalID: -1573023227271098270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_16
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 1
+        width: 119
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0920df1ff5312e0800000000000000
+      internalID: -2156274303643774738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_17
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 1
+        width: 99
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1ebb0a33e18a540800000000000000
+      internalID: 5019294991793250802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_18
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 59
+        width: 100
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91ab20e185c33e80800000000000000
+      internalID: -8199993334909132385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_19
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 1
+        width: 124
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f476242fffd7d2280800000000000000
+      internalID: -9066451936592369841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_20
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 59
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0bc2256fb6fbdf0800000000000000
+      internalID: -162292355877261150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_21
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 40
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc69ce8476ddf770800000000000000
+      internalID: 8646302655721336025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skelet1_22
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 1
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1dfacc71bab10a50800000000000000
+      internalID: 6485670209855880477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      skelet1_0: 4819931225984249436
+      skelet1_1: 392915861710504716
+      skelet1_10: 643154263060468750
+      skelet1_11: 974706880060735246
+      skelet1_12: -8520693018570960682
+      skelet1_13: 1343979528325292071
+      skelet1_14: 1534294094153953990
+      skelet1_15: -1573023227271098270
+      skelet1_16: -2156274303643774738
+      skelet1_17: 5019294991793250802
+      skelet1_18: -8199993334909132385
+      skelet1_19: -9066451936592369841
+      skelet1_2: -3025893284240987443
+      skelet1_20: -162292355877261150
+      skelet1_21: 8646302655721336025
+      skelet1_22: 6485670209855880477
+      skelet1_3: 8723764511050695704
+      skelet1_4: 2040624868327552042
+      skelet1_5: 2935336912184522416
+      skelet1_6: 239800808310297148
+      skelet1_7: -5631125282067286011
+      skelet1_8: -5170906286150506994
+      skelet1_9: -8160484908110227498
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
